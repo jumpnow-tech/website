@@ -31,23 +31,18 @@ src="https://www.facebook.com/tr?id=1017590994140451&ev=PageView&noscript=1"
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JumpNow — A Creative Studio</title>
-<link rel="icon" href="assets/favicon-32.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+<link rel="icon" type="image/png" sizes="256x256" href="assets/favicon-256.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png">
 <link rel="stylesheet" href="assets/colors_and_type.css">
 <template id="__bundler_thumbnail" data-bg-color="#ffffff">
   <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
     <rect width="1200" height="800" fill="#ffffff"/>
-    <g transform="translate(600 400)" fill="#FF001C">
-      <!-- stylized hashtag with upward arrow -->
-      <rect x="-180" y="-60" width="360" height="36" rx="4"/>
-      <rect x="-180" y="24" width="360" height="36" rx="4"/>
-      <rect x="-110" y="-180" width="36" height="360" rx="4"/>
-      <rect x="74" y="-180" width="36" height="360" rx="4"/>
-      <!-- arrow piercing top-left -->
-      <polygon points="-200,-200 -60,-200 -60,-160 -130,-160 -60,-90 -90,-60 -160,-130 -160,-60 -200,-60"/>
-    </g>
-    <g transform="translate(600 640)" fill="#1A1A1A" font-family="Arial Black, sans-serif" font-weight="900" text-anchor="middle">
-      <text font-size="72" letter-spacing="-2">jumpnow<tspan fill="#FF001C">.</tspan></text>
-    </g>
+    <image href="assets/logo-horizontal.png" x="168" y="250" width="864" height="257"/>
   </svg>
 </template>
 <style>
@@ -65,9 +60,11 @@ src="https://www.facebook.com/tr?id=1017590994140451&ev=PageView&noscript=1"
     color: var(--jn-charcoal);
   }
   .eyebrow-line::before {
-    content: "#";
-    font-family: var(--font-display); font-weight: 900;
-    color: var(--jn-red); font-size: 14px;
+    content: "";
+    width: 8px; height: 8px;
+    border-radius: 2px;
+    background: var(--jn-red);
+    flex: 0 0 auto;
   }
   .eyebrow-line.on-dark { color: rgba(255,255,255,0.7); }
   .dot { color: var(--jn-red); }
@@ -137,7 +134,7 @@ src="https://www.facebook.com/tr?id=1017590994140451&ev=PageView&noscript=1"
   }
   .nav.scrolled { border-bottom-color: var(--border-1); background: rgba(255,255,255,0.94); }
   .nav-brand { display: flex; align-items: center; text-decoration: none; gap: 8px; }
-  .nav-brand img { height: 28px; display: block; }
+  .nav-brand img { height: 40px; width: auto; display: block; }
   .nav-links { display: flex; gap: 32px; align-items: center; }
   .nav-link {
     font-family: var(--font-sans); font-size: 14px; font-weight: 600;
@@ -247,7 +244,7 @@ src="https://www.facebook.com/tr?id=1017590994140451&ev=PageView&noscript=1"
   .hero-copy { min-width: 0; }
   .hero-eyebrow { margin-bottom: 28px; }
   .hero-headline {
-    font-family: var(--font-display); font-weight: 900;
+    font-family: 'Rubik', var(--font-display); font-weight: 900;
     font-size: clamp(56px, 7.6vw, 128px);
     line-height: 0.88; letter-spacing: -0.035em;
     text-transform: lowercase; color: var(--jn-ink);
@@ -300,7 +297,12 @@ src="https://www.facebook.com/tr?id=1017590994140451&ev=PageView&noscript=1"
     color: var(--jn-charcoal);
     display: inline-flex; align-items: center; gap: 4px;
   }
-  .creator-footer .cf-label .h { color: var(--jn-red); font-family: var(--font-display); font-weight: 900; font-size: 12px; }
+  .creator-footer .cf-label .h {
+    display: inline-block;
+    width: 8px; height: 8px;
+    border-radius: 2px;
+    background: var(--jn-red);
+  }
   .creator-footer .cf-counter {
     justify-self: end;
     font-family: var(--font-mono); font-size: 10px; font-weight: 700;
@@ -770,7 +772,7 @@ src="https://www.facebook.com/tr?id=1017590994140451&ev=PageView&noscript=1"
   .contact-eyebrow {
     color: rgba(255,255,255,0.75); margin-bottom: 28px;
   }
-  .contact-eyebrow::before { color: #fff; }
+  .contact-eyebrow::before { background: #fff; }
   .contact-h {
     font-family: var(--font-display); font-weight: 900;
     font-size: clamp(56px, 7vw, 120px); line-height: 0.88;
@@ -925,7 +927,7 @@ src="https://www.facebook.com/tr?id=1017590994140451&ev=PageView&noscript=1"
     display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 48px;
     padding-bottom: 56px; border-bottom: 1px solid rgba(255,255,255,0.15);
   }
-  .footer-brand img { width: 170px; display: block; margin-bottom: 24px; }
+  .footer-brand img { width: 170px; height: auto; display: block; margin-bottom: 24px; }
   .footer-tagline {
     font-family: var(--font-display); font-weight: 900; font-size: 22px;
     line-height: 1.15; text-transform: lowercase; color: #fff; margin: 0;
@@ -1140,7 +1142,7 @@ src="https://www.facebook.com/tr?id=1017590994140451&ev=PageView&noscript=1"
       <!-- ribbons + name tag dropped: provided artwork already contains them -->
       <div class="creator-dots" id="creator-dots" role="tablist" aria-label="Choose featured creator"></div>
       <div class="creator-footer">
-        <span class="cf-label"><span class="h">#</span>featured work</span>
+        <span class="cf-label"><span class="h" aria-hidden="true"></span>featured work</span>
         <span></span>
         <span class="cf-counter"><span id="creator-cur">01</span> / 08</span>
       </div>
@@ -1545,7 +1547,7 @@ src="https://www.facebook.com/tr?id=1017590994140451&ev=PageView&noscript=1"
     </div>
     <div class="footer-bottom">
       <span>© 2026 jumpnow. all rights reserved.</span>
-      <span class="tag">#the world won't pause for you. <span class="wordmark on-dark">jumpnow<span class="wm-dot">.</span></span></span>
+      <span class="tag">the world won't pause for you. <span class="wordmark on-dark">jumpnow<span class="wm-dot">.</span></span></span>
       <span>chennai, india</span>
     </div>
   </div>
