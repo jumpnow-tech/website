@@ -167,14 +167,16 @@ src="https://www.facebook.com/tr?id=1017590994140451&ev=PageView&noscript=1"
     pointer-events: none;
   }
   .swipe-btn > * { position: relative; z-index: 1; }
+  .swipe-btn .wordmark { color: #fff; }
   .swipe-btn .wordmark .dot { color: var(--jn-red); }
   .swipe-btn:not(:disabled):hover {
     background: #fff;
-    color: var(--jn-ink);
+    color: #fff;
     border-color: var(--jn-ink);
     transform: translateY(-2px);
   }
   .swipe-btn:not(:disabled):hover::before { transform: translateX(0); }
+  .swipe-btn:not(:disabled):hover .wordmark { color: #fff; }
   .swipe-btn:not(:disabled):hover .wordmark .dot { color: #fff; }
 
   .nav-cta {
@@ -364,7 +366,6 @@ src="https://www.facebook.com/tr?id=1017590994140451&ev=PageView&noscript=1"
     box-shadow: 0 2px 0 rgba(0,0,0,0.04);
   }
   .ribbon .x { color: var(--jn-charcoal); font-size: 13px; font-family: var(--font-mono); }
-  .ribbon .hash { color: var(--jn-red); font-family: var(--font-display); }
   .ribbon-1 { top: 36%; transform: rotate(-14deg); }
   .ribbon-2 { top: 62%; transform: rotate(-14deg); }
   .ribbon-3 { top: 82%; transform: rotate(-14deg); }
@@ -1195,7 +1196,7 @@ src="https://www.facebook.com/tr?id=1017590994140451&ev=PageView&noscript=1"
       <h3 class="service-title">influencer marketing<span class="dot">.</span></h3>
       <p class="service-body">we connect brands with the right creators across instagram, youtube and emerging platforms — from micro to mega, across every niche in india. briefs, picks, deliverables, reporting, end-to-end.</p>
       <div class="service-foot">
-        <span class="service-tag">#briefs</span>
+        <span class="service-tag">briefs</span>
         <span class="service-learn">learn more <span class="arrow"></span></span>
       </div>
     </a>
@@ -1204,7 +1205,7 @@ src="https://www.facebook.com/tr?id=1017590994140451&ev=PageView&noscript=1"
       <h3 class="service-title">talent management<span class="dot">.</span></h3>
       <p class="service-body">we represent and grow india's top digital creators — brand deals, content strategy, commercial calendar and long-term career development, all handled by a team that treats careers like products.</p>
       <div class="service-foot">
-        <span class="service-tag">#roster</span>
+        <span class="service-tag">roster</span>
         <span class="service-learn">learn more <span class="arrow"></span></span>
       </div>
     </a>
@@ -1213,7 +1214,7 @@ src="https://www.facebook.com/tr?id=1017590994140451&ev=PageView&noscript=1"
       <h3 class="service-title">content production<span class="dot">.</span></h3>
       <p class="service-body">our in-house studio for branded content, campaign films, short-form and shoots. ideation, direction, production and post — briefs on monday, live by friday.</p>
       <div class="service-foot">
-        <span class="service-tag">#onset</span>
+        <span class="service-tag">onset</span>
         <span class="service-learn">learn more <span class="arrow"></span></span>
       </div>
     </a>
